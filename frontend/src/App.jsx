@@ -10,7 +10,9 @@ import GenerateDocument from "./pages/GenerateDocument";
 import KnowYourRights from "./pages/KnowYourRights";
 import Payment from "./pages/Payment";
 import CourtSelection from "./pages/CourtSelection";
-
+import EmploymentRights from "./pages/EmploymentRights";
+import FamilyLaw from "./pages/FamilyLaw";
+import PropertyLaw from "./pages/PropertyLaw";
 // Styles
 import "./styles/main.css";
 import "./styles/responsive.css";
@@ -33,6 +35,9 @@ function App() {
             <Route path="/rights" element={<KnowYourRights />} />
             <Route path="/payment" element={<Payment />} />
             <Route path="/courts" element={<CourtSelection />} />
+            <Route path="/rights/employment" element={<EmploymentRights />} />
+            <Route path="/rights/family" element={<FamilyLaw />} />
+            <Route path="/rights/property" element={<PropertyLaw />} />
           </Routes>
         </main>
 

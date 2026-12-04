@@ -21,12 +21,10 @@ function ChatBox() {
     setLoading(true);
 
     try {
-      // Call backend API
-      const response = await apiClient.post("/api/chat", { message: input });
+      // Call backend API (fixed endpoint + payload)
+      const response = await apiClient.post("/qna", { question: input });
 
-
-      const reply = response.data.reply || "Sorry, I couldn’t process that.";
-
+      const reply = response.data.answer || "Sorry, I couldn’t process that.";
 
       setMessages([...newMessages, { sender: "assistant", text: reply }]);
     } catch (err) {
@@ -65,3 +63,4 @@ function ChatBox() {
 }
 
 export default ChatBox;
+

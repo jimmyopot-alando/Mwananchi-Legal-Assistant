@@ -4,7 +4,7 @@ import axios from "axios";
 
 // Create an Axios instance with default settings
 const apiClient = axios.create({
-  baseURL: "http://localhost:5000/api", // Adjust to match your backend server
+  baseURL: "http://localhost:5000", // Adjust to match your backend server
   timeout: 10000, // 10 seconds timeout
   headers: {
     "Content-Type": "application/json",
