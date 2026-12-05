@@ -13,6 +13,7 @@ import CourtSelection from "./pages/CourtSelection";
 import EmploymentRights from "./pages/EmploymentRights";
 import FamilyLaw from "./pages/FamilyLaw";
 import PropertyLaw from "./pages/PropertyLaw";
+import BusinessLaw from "./pages/BusinessLaw";
 // Styles
 import "./styles/main.css";
 import "./styles/responsive.css";
@@ -38,6 +39,7 @@ function App() {
             <Route path="/rights/employment" element={<EmploymentRights />} />
             <Route path="/rights/family" element={<FamilyLaw />} />
             <Route path="/rights/property" element={<PropertyLaw />} />
+            <Route path="/rights/business" element={<BusinessLaw />} />
           </Routes>
         </main>
 
