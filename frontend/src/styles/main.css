@@ -453,3 +453,16 @@ body {
   border-radius: 6px;
   cursor: pointer;
 }
+.rights-link {
+  display: inline-block;
+  padding: 10px 16px;
+  margin: 5px;
+  background: #1e40af;
+  color: white;
+  text-decoration: none;
+  border-radius: 6px;
+}
+
+.rights-link:hover {
+  background: #2563eb;
+}

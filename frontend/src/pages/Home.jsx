@@ -1,5 +1,5 @@
 // frontend/src/pages/Home.jsx
-
+import { Link } from "react-router-dom";
 import React from "react";
 import ChatBox from "../components/ChatBox";
 import VoiceChat from "../components/VoiceChat";
@@ -39,10 +39,22 @@ function Home() {
       <section className="home-section rights-section">
         <h2>📚 Know Your Rights</h2>
         <div className="rights-buttons">
-          <button>Employment Rights</button>
-          <button>Family Law</button>
-          <button>Property Law</button>
-        </div>
+  <Link className="rights-link" to="/rights/employment">
+    Employment Rights
+  </Link>
+
+  <Link className="rights-link" to="/rights/family">
+    Family Law
+  </Link>
+
+  <Link className="rights-link" to="/rights/property">
+    Property Law
+  </Link>
+
+  <Link className="rights-link" to="/rights/business">
+    Business Law
+  </Link>
+</div>
         <p>Learn more about your legal rights and protections.</p>
       </section>
 
