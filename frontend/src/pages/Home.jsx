@@ -20,19 +20,13 @@ function Home() {
       {/* Chat with Assistant */}
       <section className="home-section chat-section">
         <h2>💬 Chat with Assistant</h2>
-        <div className="chat-box">
-          <p className="chat-message">Hello! How can I assist you today?</p>
-          <input type="text" placeholder="Type your message..." />
-          <button>Send</button>
-        </div>
+        <ChatBox />
       </section>
 
       {/* Voice Interaction */}
       <section className="home-section voice-section">
         <h2>🎤 Voice Interaction</h2>
-        <div className="voice-box">
-          <button className="voice-button">Tap to Speak</button>
-        </div>
+        <VoiceChat />
       </section>
 
       {/* Know Your Rights */}
@@ -61,20 +55,13 @@ function Home() {
       {/* Find Courts */}
       <section className="home-section courts-section">
         <h2>🏛️ Find Courts</h2>
-        <div className="court-search">
-          <input type="text" placeholder="Enter your location..." />
-          <button>Search</button>
-        </div>
-        <div className="court-map-placeholder">
-          <p>[Map will appear here]</p>
-        </div>
+        <CourtFinder />
       </section>
 
       {/* Legal Fees */}
       <section className="home-section fees-section">
         <h2>💰 Legal Fees</h2>
-        <p>Calculate estimated legal costs and fees.</p>
-        <button>View Fee Breakdown</button>
+        <FeeBreakdown />
       </section>
 
       <footer className="home-footer">
