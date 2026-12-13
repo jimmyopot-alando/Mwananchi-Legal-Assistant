@@ -12,7 +12,7 @@ function CourtFinder() {
   useEffect(() => {
     const fetchCourts = async () => {
       try {
-        const response = await apiClient.get("/courts");
+        const response = await apiClient.get("/api/courts");
         setCourts(response.data || []);
         setFilteredCourts(response.data || []);
       } catch (err) {

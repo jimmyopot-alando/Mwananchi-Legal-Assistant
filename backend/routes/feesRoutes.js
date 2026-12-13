@@ -1,17 +1,25 @@
 import express from "express";
-import axios from "axios";
 
 const router = express.Router();
 
-// POST: calculate fees
-router.post("/", async (req, res) => {
-  try {
-    const { caseType, amount } = req.body;
-    const response = await axios.post("http://localhost:8000/fees", { caseType, amount });
-    res.json(response.data);
-  } catch (err) {
-    res.status(500).json({ error: "Fee calculator error", details: err.message });
-  }
+router.get("/", async (req, res) => {
+  res.json([
+    {
+      name: "Business Registration",
+      category: "Business",
+      amount: 1500,
+    },
+    {
+      name: "Employment Dispute Filing",
+      category: "Labour",
+      amount: 2500,
+    },
+    {
+      name: "Land Case Filing",
+      category: "Property",
+      amount: 5000,
+    },
+  ]);
 });
 
 export default router;

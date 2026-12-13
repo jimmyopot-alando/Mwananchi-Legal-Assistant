@@ -13,7 +13,7 @@ function FeeBreakdown() {
   useEffect(() => {
     const fetchFees = async () => {
       try {
-        const response = await apiClient.get("/fees");
+        const response = await apiClient.get("/api/fees");
         setFees(response.data || []);
         setFilteredFees(response.data || []);
       } catch (err) {

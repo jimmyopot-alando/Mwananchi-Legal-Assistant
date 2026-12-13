@@ -22,7 +22,9 @@ function ChatBox() {
 
     try {
       // Call backend API (fixed endpoint + payload)
-      const response = await apiClient.post("/qna", { question: input });
+      const response = await apiClient.post("/api/chat", {
+  message: input,
+});
 
       const reply = response.data.answer || "Sorry, I couldn’t process that.";
 
