@@ -4,7 +4,10 @@ import axios from "axios";
 
 // Create an Axios instance with default settings
 const apiClient = axios.create({
-  baseURL: "http://localhost:5000",
+  baseURL:
+    process.env.NODE_ENV === "production"
+      ? "https://mwananchi-backend.onrender.com"
+      : "http://localhost:5000",
   timeout: 10000,
   headers: {
     "Content-Type": "application/json",
