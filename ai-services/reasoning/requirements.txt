@@ -7,7 +7,7 @@ pydantic==2.9.0
 
 # NLP + text processing
 regex==2024.9.11
-franc==0.2.4   # language detection
+franc==0.3.10   # language detection
 nltk==3.9.1    # optional: tokenization, stopwords, etc.
 
 # Utilities
