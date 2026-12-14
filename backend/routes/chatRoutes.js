@@ -1,13 +1,41 @@
 import express from "express";
+import axios from "axios";
 
 const router = express.Router();
 
 router.post("/", async (req, res) => {
-  const { message } = req.body;
+  try {
+    const { message } = req.body;
 
-  res.json({
-    answer: `You asked: ${message}. To register a business in Kenya, visit eCitizen and complete the business registration process.`,
-  });
+    const response = await axios.post(
+      "https://mwananchi-reasoning.onrender.com/reason",
+      {
+        text: message,
+        task: "analysis",
+      }
+    );
+
+    const result = response.data.result;
+
+    res.json({
+      answer: `
+Summary:
+${result.summary}
+
+Keywords:
+${result.keywords.join(", ")}
+
+Entities:
+${result.entities.join(", ")}
+      `.trim(),
+    });
+  } catch (error) {
+    console.error(error.message);
+
+    res.status(500).json({
+      answer: "Reasoning AI service is currently unavailable.",
+    });
+  }
 });
 
 export default router;
