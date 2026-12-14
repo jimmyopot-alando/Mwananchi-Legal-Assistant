@@ -18,7 +18,7 @@ It combines a **MERN stack** (MongoDB, Express, React, Node.js) with **Python AI
 - **AI Services**: Python microservices for NLP, compliance, and document drafting
 - **Data Layer**: MongoDB + curated legal datasets
 - **Deployment**: Docker Compose orchestration
-
+```
 ## 📂 Project Structure
 
 Mwananchi-Legal-Assistant/
@@ -74,7 +74,7 @@ Mwananchi-Legal-Assistant/
 │
 └── metrics/
     └── reports/
-
+```
 ## 🚀 Getting Started
 1. Clone the repo:
    ```bash
